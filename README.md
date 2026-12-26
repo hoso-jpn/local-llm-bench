@@ -8,6 +8,49 @@
 - 評価計画：[docs/plan.md](docs/plan.md)
 - 検証環境と変更履歴：[docs/env/seedcore-01.md](docs/env/seedcore-01.md)
 
+## 結果の要約
+
+Seedcore-01（RTX 5090、PCIe 5.0 x8）で Qwen3.8-Flash-Next を動かした記録済みの結果だけをまとめた。条件の詳細・条件ごとの表・予想との照合は、各行の `prereg.md`（「結果」の節）にある。
+
+| トラック | エンジン（構成） | decode | TTFT（コード） | 品質（正答率：GSM8K / HumanEval / JCommonsenseQA / JSON） | VRAM 最大 | 記録 |
+| --- | --- | --- | --- | --- | --- | --- |
+| A：エンジン単体 | FreeToken v0.2.0（GGUF IQ3_XXS） | 142.2 tok/s | 1K 1.56 s / 30K 24.24 s | 98.7% / 98.2% / 97.7% / 100% | 28.8 GiB | [trackA](results/2026-10-31_trackA/prereg.md)、[quality](results/2026-11-01_quality/report.md) |
+| A：エンジン単体 | Strata v0.1.42（同じ GGUF、MTP なし） | 134.7 tok/s | 1K 0.79 s / 30K 4.67 s | 98.0% / 97.6% / 98.3% / 100% | 31.5 GiB | 同上 |
+| B：出荷状態 | FreeToken v0.2.0（NVFP4） | 64.5 tok/s | 1K 2.54 s / 30K 10.64 s | 98.3% / 97.6% / 98.0% / 100% | 30.1 GiB | [trackB](results/2026-11-01_trackB/prereg.md)、[quality](results/2026-11-01_quality/report.md) |
+| B：出荷状態 | Strata v0.1.42（IQ3_S＋MTP） | 192.1 tok/s | 1K 1.06 s / 30K 4.95 s | 98.3% / 97.0% / 98.3% / 100% | 31.6 GiB | 同上 |
+| C：多ターン | FreeToken v0.2.0（NVFP4、トラックB と同じ構成） | 63.4 tok/s（1ターン目） | 30K 1ターン目 10.79 s、2・3ターン目 2.47 s | 未計測（構成はトラックB と同じ） | 30.1 GiB | [trackC](results/2026-11-01_trackC/prereg.md) |
+| C：多ターン | Strata v0.1.42（IQ3_S＋MTP、トラックB と同じ構成） | 189.4 tok/s（1ターン目） | 30K 1ターン目 4.95 s、2・3ターン目 0.11 s | 未計測（構成はトラックB と同じ） | 31.6 GiB | 同上 |
+
+値の定義（捨ての1回を除く）：
+
+- **decode**：そのトラック・エンジンの全リクエストの decode 速度の中央値（コード・日本語、入力 1K〜30K、出力 256 / 1,024 を通して。トラックC は1ターン目だけ）
+- **TTFT**：コード・1ターン目の中央値。トラックC の「2・3ターン目」は、コード・日本語の全入力長を通した中央値（入力 1K は測っていない）
+- **品質**：`results/2026-11-01_quality/` の正答率。トラックA の行は近似なしの構成（A）、トラックB の行は出荷状態（B）。問題数は 300 / 164 / 300 / 50
+- **VRAM 最大**：リクエストごとに記録した使用量（`vram_used_max_gib`）の最大
+
+`prereg.md` の表は、セッションごとの中央値を平均するなど集計の仕方が違うため、小数点以下が少し異なる（例：トラックA の decode は 142.3 / 134.8 tok/s）。
+
+### 再現コマンド
+
+記録済みの結果から集計し直す（計測はしない。GPU・サーバは不要）：
+
+| 対象 | コマンド |
+| --- | --- |
+| 上表の decode・TTFT・VRAM（全行） | `python3 analysis/readme_table.py` |
+| トラックA の条件ごとの表 | `python3 bench/llm_engine_bench.py --summarize results/2026-10-31_trackA/all.jsonl` |
+| トラックB の条件ごとの表 | `python3 bench/llm_engine_bench.py --summarize results/2026-11-01_trackB/all.jsonl` |
+| トラックC の条件ごとの表 | `python3 bench/llm_engine_bench.py --summarize results/2026-11-01_trackC/freetoken_s1/results.jsonl`（Strata は `strata_s1/`） |
+| 品質（トラックA・B の行） | `python3 bench/quality_eval.py report results/2026-11-01_quality/*/scored.jsonl` |
+
+Seedcore-01 で計測し直す（`prereg.md` を先にコミットしておく）：
+
+| 対象 | コマンド |
+| --- | --- |
+| トラックA | `bash scripts/run_trackA_full.sh results/<日付>_trackA` |
+| トラックB | `TRACK=B bash scripts/run_trackA_full.sh results/<日付>_trackB` |
+| トラックC | 計測に使った引数の記録がない。条件は [trackC の prereg.md](results/2026-11-01_trackC/prereg.md)、起動は `scripts/run_track.sh <engine> C <出力先> ...` |
+| 品質 | `bash scripts/run_quality_all.sh results/<日付>_quality` |
+
 ## 比較の考え方
 
 速度の差がエンジン・量子化・MTP（投機的デコード）のどれから来ているかを分けるため、計測を3つのトラックに分ける。
