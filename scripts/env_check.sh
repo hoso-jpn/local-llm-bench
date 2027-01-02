@@ -2,6 +2,8 @@
 # 計測環境を記録する。使い方: bash scripts/env_check.sh results/<run>/env_check.txt
 # RAM速度の取得に sudo を使う（パスワードを一度求められる）。
 set -u
+# 公開する記録に、ホームディレクトリのパスとカーネルの版を残さない。
+redact() { sed -e "s|${HOME%/}|\$HOME|g"; }
 export LANG=C LC_ALL=C   # lscpu などの項目名を英語に固定する
 OUT="${1:-env_check.txt}"
 mkdir -p "$(dirname "$OUT")"
@@ -21,7 +23,7 @@ echo "== Disk =="
 df -h ~
 lsblk -d -o NAME,MODEL,SIZE
 echo "== OS =="
-uname -r; lsb_release -ds
+lsb_release -ds   # カーネルの版は記録しない
 echo "== Python =="
 python3 --version; command -v uv || echo "uv なし"
 echo "== FreeToken =="
@@ -30,4 +32,4 @@ echo "== Strata =="
 command -v strata || ls -d ~/Strata 2>/dev/null || echo "未導入"
 echo "== 既存モデル =="
 du -sh ~/.cache/huggingface/hub/models--* 2>/dev/null | sort -h | tail
-} 2>&1 | tee "$OUT"
+} 2>&1 | redact | tee "$OUT"

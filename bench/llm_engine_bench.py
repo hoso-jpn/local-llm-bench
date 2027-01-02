@@ -309,7 +309,6 @@ def record_env(path):
         "gpu": "nvidia-smi --query-gpu=name,driver_version,pcie.link.gen.current,pcie.link.width.current,"
                "pcie.link.width.max,memory.total --format=csv,noheader",
         "ram_speed": "sudo -n dmidecode -t memory 2>/dev/null | grep -i 'Configured Memory Speed' | sort | uniq -c",
-        "kernel": "uname -r",
         "cpu": "lscpu | grep 'Model name'",
     }
     env = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S")}
