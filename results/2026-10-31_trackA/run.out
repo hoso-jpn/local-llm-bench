@@ -111,16 +111,16 @@ ready_after_s=27
 == [20:46:26] 停止してログを保存
 保存して停止しました: results/2026-10-31_trackA/freetoken_s1
 合計 232
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa  4096 10月 31 20:46 .
-drwxrwxr-x 3 yusuke-hosokawa yusuke-hosokawa  4096 10月 31 20:17 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 10645 10月 31 20:46 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  2063 10月 31 20:17 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 22943 10月 31 20:46 freetoken.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   481 10月 31 20:46 freetoken_args.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 99429 10月 31 20:46 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    41 10月 31 20:17 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 62746 10月 31 20:46 results.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    17 10月 31 20:17 startup.txt
+drwxrwxr-x 2 user user  4096 10月 31 20:46 .
+drwxrwxr-x 3 user user  4096 10月 31 20:17 ..
+-rw-rw-r-- 1 user user 10645 10月 31 20:46 bench_stdout.txt
+-rw-rw-r-- 1 user user  2063 10月 31 20:17 env_check.txt
+-rw-rw-r-- 1 user user 22943 10月 31 20:46 freetoken.log.gz
+-rw-rw-r-- 1 user user   481 10月 31 20:46 freetoken_args.txt
+-rw-rw-r-- 1 user user 99429 10月 31 20:46 gpu.csv
+-rw-rw-r-- 1 user user    41 10月 31 20:17 repo_commit.txt
+-rw-rw-r-- 1 user user 62746 10月 31 20:46 results.jsonl
+-rw-rw-r-- 1 user user    17 10月 31 20:17 startup.txt
 == 集計
 engine	track	label	model_file	prompt_kind	input_len	output_len	turn	ttft_s(median[min-max])	decode_tps(median[min-max])	prefill_tps(median[min-max])	gap_p99_ms(median[min-max])	draft_accept_rate(median[min-max])	mem_available_min_gib(median[min-max])	pcie_rx_avg_gbps(median[min-max])	n
 freetoken	A	s1	GSQ-RCO-IQ3_XXS	code	1024	1024	0	1.56[1.56-1.56]	133.47[131.40-134.18]	693.50[691.50-696.10]	11.00[10.70-11.60]	-	69.64[69.63-69.64]	8.11[7.66-8.27]	5

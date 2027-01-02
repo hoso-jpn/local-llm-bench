@@ -123,16 +123,16 @@ dexing errors
 == [09:58:03] 停止してログを保存
 保存して停止しました: results/2026-11-01_trackB/freetoken_s1
 合計 236
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 09:58 .
-drwxrwxr-x 6 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 09:28 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  10580 11月  1 09:58 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   1867 11月  1 09:27 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  21810 11月  1 09:58 freetoken.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    444 11月  1 09:58 freetoken_args.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 105579 11月  1 09:58 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     41 11月  1 09:27 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  61981 11月  1 09:58 results.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     17 11月  1 09:27 startup.txt
+drwxrwxr-x 2 user user   4096 11月  1 09:58 .
+drwxrwxr-x 6 user user   4096 11月  1 09:28 ..
+-rw-rw-r-- 1 user user  10580 11月  1 09:58 bench_stdout.txt
+-rw-rw-r-- 1 user user   1867 11月  1 09:27 env_check.txt
+-rw-rw-r-- 1 user user  21810 11月  1 09:58 freetoken.log.gz
+-rw-rw-r-- 1 user user    444 11月  1 09:58 freetoken_args.txt
+-rw-rw-r-- 1 user user 105579 11月  1 09:58 gpu.csv
+-rw-rw-r-- 1 user user     41 11月  1 09:27 repo_commit.txt
+-rw-rw-r-- 1 user user  61981 11月  1 09:58 results.jsonl
+-rw-rw-r-- 1 user user     17 11月  1 09:27 startup.txt
 == 集計
 engine	track	label	model_file	prompt_kind	input_len	output_len	turn	ttft_s(median[min-max])	decode_tps(median[min-max])	prefill_tps(median[min-max])	gap_p99_ms(median[min-max])	draft_accept_rate(median[min-max])	mem_available_min_gib(median[min-max])	pcie_rx_avg_gbps(median[min-max])	n
 freetoken	B	s1	NVFP4	code	1024	1024	0	2.50[2.49-2.51]	59.09[58.39-60.84]	434.10[432.30-435.40]	31.20[30.60-32.20]	-	50.73[50.71-50.74]	15.18[14.16-15.22]	5
@@ -262,17 +262,17 @@ ready_after_s=20
 == [10:11:43] 停止してログを保存
 保存して停止しました: results/2026-11-01_trackB/strata_s1
 合計 184
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa  4096 11月  1 10:11 .
-drwxrwxr-x 6 yusuke-hosokawa yusuke-hosokawa  4096 11月  1 09:28 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 10081 11月  1 10:11 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  4498 11月  1 10:11 container.log.gz
--rw-r--r-- 1 yusuke-hosokawa yusuke-hosokawa  8311 11月  1 10:11 engine-strata-iq3_s.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  1867 11月  1 09:58 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 43782 11月  1 10:11 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    41 11月  1 09:58 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 76176 11月  1 10:11 results.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    17 11月  1 09:58 startup.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    15 11月  1 10:11 strata_env.txt
+drwxrwxr-x 2 user user  4096 11月  1 10:11 .
+drwxrwxr-x 6 user user  4096 11月  1 09:28 ..
+-rw-rw-r-- 1 user user 10081 11月  1 10:11 bench_stdout.txt
+-rw-rw-r-- 1 user user  4498 11月  1 10:11 container.log.gz
+-rw-r--r-- 1 user user  8311 11月  1 10:11 engine-strata-iq3_s.log.gz
+-rw-rw-r-- 1 user user  1867 11月  1 09:58 env_check.txt
+-rw-rw-r-- 1 user user 43782 11月  1 10:11 gpu.csv
+-rw-rw-r-- 1 user user    41 11月  1 09:58 repo_commit.txt
+-rw-rw-r-- 1 user user 76176 11月  1 10:11 results.jsonl
+-rw-rw-r-- 1 user user    17 11月  1 09:58 startup.txt
+-rw-rw-r-- 1 user user    15 11月  1 10:11 strata_env.txt
 == 集計
 engine	track	label	model_file	prompt_kind	input_len	output_len	turn	ttft_s(median[min-max])	decode_tps(median[min-max])	prefill_tps(median[min-max])	gap_p99_ms(median[min-max])	draft_accept_rate(median[min-max])	mem_available_min_gib(median[min-max])	pcie_rx_avg_gbps(median[min-max])	n
 strata	B	s1	GSQ-RCO-IQ3_S	code	1024	1024	0	1.07[1.07-1.07]	219.66[215.27-225.63]	1011.70[1010.00-1014.30]	17.80[17.00-18.80]	0.74[0.74-0.77]	69.32[69.32-69.33]	7.39[6.30-8.08]	5
@@ -402,17 +402,17 @@ ready_after_s=15
 == [10:25:13] 停止してログを保存
 保存して停止しました: results/2026-11-01_trackB/strata_s2
 合計 184
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa  4096 11月  1 10:25 .
-drwxrwxr-x 6 yusuke-hosokawa yusuke-hosokawa  4096 11月  1 09:28 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 10080 11月  1 10:25 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  4503 11月  1 10:25 container.log.gz
--rw-r--r-- 1 yusuke-hosokawa yusuke-hosokawa  8244 11月  1 10:25 engine-strata-iq3_s.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  1867 11月  1 10:12 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 43709 11月  1 10:25 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    41 11月  1 10:12 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 76175 11月  1 10:25 results.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    17 11月  1 10:12 startup.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    15 11月  1 10:25 strata_env.txt
+drwxrwxr-x 2 user user  4096 11月  1 10:25 .
+drwxrwxr-x 6 user user  4096 11月  1 09:28 ..
+-rw-rw-r-- 1 user user 10080 11月  1 10:25 bench_stdout.txt
+-rw-rw-r-- 1 user user  4503 11月  1 10:25 container.log.gz
+-rw-r--r-- 1 user user  8244 11月  1 10:25 engine-strata-iq3_s.log.gz
+-rw-rw-r-- 1 user user  1867 11月  1 10:12 env_check.txt
+-rw-rw-r-- 1 user user 43709 11月  1 10:25 gpu.csv
+-rw-rw-r-- 1 user user    41 11月  1 10:12 repo_commit.txt
+-rw-rw-r-- 1 user user 76175 11月  1 10:25 results.jsonl
+-rw-rw-r-- 1 user user    17 11月  1 10:12 startup.txt
+-rw-rw-r-- 1 user user    15 11月  1 10:25 strata_env.txt
 == 集計
 engine	track	label	model_file	prompt_kind	input_len	output_len	turn	ttft_s(median[min-max])	decode_tps(median[min-max])	prefill_tps(median[min-max])	gap_p99_ms(median[min-max])	draft_accept_rate(median[min-max])	mem_available_min_gib(median[min-max])	pcie_rx_avg_gbps(median[min-max])	n
 strata	B	s2	GSQ-RCO-IQ3_S	code	1024	1024	0	1.07[1.07-1.07]	221.62[221.51-225.19]	1011.10[1009.90-1015.40]	18.40[17.60-19.10]	0.77[0.75-0.79]	69.26[69.25-69.28]	6.60[6.39-7.20]	5
@@ -543,16 +543,16 @@ ready_after_s=63
 == [10:57:54] 停止してログを保存
 保存して停止しました: results/2026-11-01_trackB/freetoken_s2
 合計 240
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 10:58 .
-drwxrwxr-x 6 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 09:28 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  10601 11月  1 10:57 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   1867 11月  1 10:25 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  21732 11月  1 10:57 freetoken.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    444 11月  1 10:57 freetoken_args.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 106819 11月  1 10:57 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     41 11月  1 10:25 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  61992 11月  1 10:57 results.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     17 11月  1 10:26 startup.txt
+drwxrwxr-x 2 user user   4096 11月  1 10:58 .
+drwxrwxr-x 6 user user   4096 11月  1 09:28 ..
+-rw-rw-r-- 1 user user  10601 11月  1 10:57 bench_stdout.txt
+-rw-rw-r-- 1 user user   1867 11月  1 10:25 env_check.txt
+-rw-rw-r-- 1 user user  21732 11月  1 10:57 freetoken.log.gz
+-rw-rw-r-- 1 user user    444 11月  1 10:57 freetoken_args.txt
+-rw-rw-r-- 1 user user 106819 11月  1 10:57 gpu.csv
+-rw-rw-r-- 1 user user     41 11月  1 10:25 repo_commit.txt
+-rw-rw-r-- 1 user user  61992 11月  1 10:57 results.jsonl
+-rw-rw-r-- 1 user user     17 11月  1 10:26 startup.txt
 == 集計
 engine	track	label	model_file	prompt_kind	input_len	output_len	turn	ttft_s(median[min-max])	decode_tps(median[min-max])	prefill_tps(median[min-max])	gap_p99_ms(median[min-max])	draft_accept_rate(median[min-max])	mem_available_min_gib(median[min-max])	pcie_rx_avg_gbps(median[min-max])	n
 freetoken	B	s2	NVFP4	code	1024	1024	0	2.60[2.58-2.60]	59.41[58.49-60.83]	417.50[417.00-419.50]	30.90[30.10-32.20]	-	51.71[51.70-51.72]	15.02[14.41-15.49]	5

@@ -24,7 +24,7 @@ LABELS = [
 
 ISSUES = [
     ("環境を記録する（ステップ0）", ["type:check"], """\
-Seedcore-01 の現在の構成を記録し、`docs/env/seedcore-01.md` を更新する。
+bench-host の現在の構成を記録し、`docs/env/bench-host.md` を更新する。
 
 - [ ] `bash scripts/env_check.sh results/<日付>_env/env_check.txt` を実行する
 - [ ] 負荷中の PCIe 幅を確認する（`scripts/pcie_under_load.sh`。idle 中は Gen1 に落ちる）

@@ -46,13 +46,13 @@ loop20                           828K
 nvme0n1 WD_BLACK SN8100 4000GB   3.6T
 nvme1n1 WD_BLACK SN7100 4TB      3.6T
 == OS ==
-6.8.0-142-generic
+[kernel-version-redacted]
 Ubuntu 24.04.5 LTS
 == Python ==
 Python 3.12.3
-/home/yusuke-hosokawa/.local/bin/uv
+$HOME/.local/bin/uv
 == FreeToken ==
 == Strata ==
 未導入
 == 既存モデル ==
-22G	/home/yusuke-hosokawa/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct
+22G	$HOME/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct

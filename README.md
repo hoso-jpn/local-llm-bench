@@ -1,16 +1,16 @@
 # local-llm-bench
 
-自宅ワークステーション **Seedcore-01** で、ローカルLLMの推論エンジンを同じ条件で比較・記録するリポジトリ。
+自宅ワークステーション **bench-host** で、ローカルLLMの推論エンジンを同じ条件で比較・記録するリポジトリ。
 
 現在のテーマは、**FreeToken と Strata で Qwen3.8-Flash-Next を動かし、推論速度と品質を比較すること**。
 
 - 前回記事：[AIと実装01；RTX 5090一枚で125B級MoEを約65 tok/sで動かしてみた](https://blog.florigen.ai/posts/rtx-5090-qwen38-flash-next-freetoken)
 - 評価計画：[docs/plan.md](docs/plan.md)
-- 検証環境と変更履歴：[docs/env/seedcore-01.md](docs/env/seedcore-01.md)
+- 検証環境と変更履歴：[docs/env/bench-host.md](docs/env/bench-host.md)
 
 ## 結果の要約
 
-Seedcore-01（RTX 5090、PCIe 5.0 x8）で Qwen3.8-Flash-Next を動かした記録済みの結果だけをまとめた。条件の詳細・条件ごとの表・予想との照合は、各行の `prereg.md`（「結果」の節）にある。
+bench-host（RTX 5090、PCIe 5.0 x8）で Qwen3.8-Flash-Next を動かした記録済みの結果だけをまとめた。条件の詳細・条件ごとの表・予想との照合は、各行の `prereg.md`（「結果」の節）にある。
 
 | トラック | エンジン（構成） | decode | TTFT（コード） | 品質（正答率：GSM8K / HumanEval / JCommonsenseQA / JSON） | VRAM 最大 | 記録 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Seedcore-01（RTX 5090、PCIe 5.0 x8）で Qwen3.8-Flash-Next を動かした記
 | トラックC の条件ごとの表 | `python3 bench/llm_engine_bench.py --summarize results/2026-11-01_trackC/freetoken_s1/results.jsonl`（Strata は `strata_s1/`） |
 | 品質（トラックA・B の行） | `python3 bench/quality_eval.py report results/2026-11-01_quality/*/scored.jsonl` |
 
-Seedcore-01 で計測し直す（`prereg.md` を先にコミットしておく）：
+bench-host で計測し直す（`prereg.md` を先にコミットしておく）：
 
 | 対象 | コマンド |
 | --- | --- |

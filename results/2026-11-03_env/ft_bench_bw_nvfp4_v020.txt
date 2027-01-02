@@ -98,8 +98,8 @@ options:
     nvfp4      2.65 MB     42.1 GB/s     27.0 GB/s     1.56x  offload
        overlapped: CPU-MoE 25.1 + PCIe 24.0 GB/s -> hybrid fetches 48.9% of misses
 
-  saved: /root/.cache/freetoken/benchbw/GPU-15248469-c7a9-4de1-9546-150abf035df0.json (1 rows benched, 1 in the profile)
+  saved: /root/.cache/freetoken/benchbw/GPU-[redacted].json (1 rows benched, 1 in the profile)
 
 
 == 実行中にキャッシュへ書かれたファイル ==
-2026-11-03 06:55  1401  /data/freetoken-bench/cache/127aa0a920ce-cu130-v1/freetoken/benchbw/GPU-15248469-c7a9-4de1-9546-150abf035df0.json
+2026-11-03 06:55  1401  /data/freetoken-bench/cache/127aa0a920ce-cu130-v1/freetoken/benchbw/GPU-[redacted].json
