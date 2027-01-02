@@ -131,30 +131,30 @@ exit=127
    Main PID: 1602 (code=exited, status=0/SUCCESS)
         CPU: 4ms
 
-10月 05 08:27:38 seedcore-01 systemd[1]: Started nvidia-persistenced.service - NVIDIA Persistence Daemon.
-10月 11 06:17:58 seedcore-01 systemd[1]: Stopping nvidia-persistenced.service - NVIDIA Persistence Daemon...
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: Received signal 15
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: Socket closed.
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: PID file unlocked.
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: PID file closed.
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: The daemon no longer has permission to remove its runtime data directory /var/run/nvidia-persistenced
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: Shutdown (1602)
+10月 05 08:27:38 bench-host systemd[1]: Started nvidia-persistenced.service - NVIDIA Persistence Daemon.
+10月 11 06:17:58 bench-host systemd[1]: Stopping nvidia-persistenced.service - NVIDIA Persistence Daemon...
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: Received signal 15
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: Socket closed.
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: PID file unlocked.
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: PID file closed.
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: The daemon no longer has permission to remove its runtime data directory /var/run/nvidia-persistenced
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: Shutdown (1602)
 ls: '/run/nvidia-persistenced' にアクセスできません: そのようなファイルやディレクトリはありません
-10月 11 06:17:58 seedcore-01 systemd[1]: Stopping nvidia-persistenced.service - NVIDIA Persistence Daemon...
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: Received signal 15
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: Socket closed.
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: PID file unlocked.
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: PID file closed.
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: The daemon no longer has permission to remove its runtime data directory /var/run/nvidia-persistenced
-10月 11 06:17:58 seedcore-01 nvidia-persistenced[1602]: Shutdown (1602)
-10月 11 06:17:58 seedcore-01 systemd[1]: nvidia-persistenced.service: Deactivated successfully.
-10月 11 06:17:58 seedcore-01 systemd[1]: Stopped nvidia-persistenced.service - NVIDIA Persistence Daemon.
+10月 11 06:17:58 bench-host systemd[1]: Stopping nvidia-persistenced.service - NVIDIA Persistence Daemon...
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: Received signal 15
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: Socket closed.
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: PID file unlocked.
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: PID file closed.
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: The daemon no longer has permission to remove its runtime data directory /var/run/nvidia-persistenced
+10月 11 06:17:58 bench-host nvidia-persistenced[1602]: Shutdown (1602)
+10月 11 06:17:58 bench-host systemd[1]: nvidia-persistenced.service: Deactivated successfully.
+10月 11 06:17:58 bench-host systemd[1]: Stopped nvidia-persistenced.service - NVIDIA Persistence Daemon.
 == python:3.12 image pulled by the GPU start test
 63828510c8b5 5 days ago 1.62GB
 === kit README ===
 # FreeToken NVFP4とStrata IQ3_Sの比較キット
 
-2026-10-03作成。seedcore-01上の実測は未実施です。これは測定器、合成の固定課題、手動評価基準、測定前の記事原稿です。付属のテストは測定器の確認で、GPU性能試験ではありません。
+2026-10-03作成。bench-host上の実測は未実施です。これは測定器、合成の固定課題、手動評価基準、測定前の記事原稿です。付属のテストは測定器の確認で、GPU性能試験ではありません。
 
 ## 比較の問い
 
@@ -178,8 +178,8 @@ ls: '/run/nvidia-persistenced' にアクセスできません: そのような�
 a5-proへダウンロードしたZIPの場所に合わせて実行します。
 
 ```bash
-scp ~/Downloads/nvfp4-strata-comparison.zip yusuke-hosokawa@seedcore-01:~/
-ssh yusuke-hosokawa@seedcore-01
+scp ~/Downloads/nvfp4-strata-comparison.zip user@bench-host:~/
+ssh user@bench-host
 mkdir -p ~/apps
 unzip ~/nvfp4-strata-comparison.zip -d ~/apps
 cd ~/apps/nvfp4-strata-comparison
@@ -297,7 +297,7 @@ zip -r ~/nvfp4-strata-results.zip results configs
 
 確認した範囲はSSEのUnicode・推論文・usage・timings、usage欠落時の非推定、途中終了、HTTPエラー、ツール引数の分割、JSON評価、入力の一致、warmup除外と失敗保持です。Pythonの構文検査と固定課題の構造確認も実施しました。
 
-seedcore-01へのSSH接続、Strataのビルド・起動、FreeToken/StrataのAPI互換性、モデル品質、性能、実Open WebUI/Notion連携は未検証です。
+bench-hostへのSSH接続、Strataのビルド・起動、FreeToken/StrataのAPI互換性、モデル品質、性能、実Open WebUI/Notion連携は未検証です。
 === kit tree ===
 nvfp4-strata-comparison/VALIDATION.md
 nvfp4-strata-comparison/src/__pycache__/benchmark.cpython-312.pyc

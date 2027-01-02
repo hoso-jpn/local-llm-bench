@@ -56,17 +56,17 @@ ready_after_s=15
 == [18:37:39] 停止してログを保存
 保存して停止しました: results/2026-11-01_quality/strata_B
 合計 1324
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa    4096 11月  1 18:37 .
-drwxrwxr-x 3 yusuke-hosokawa yusuke-hosokawa    4096 11月  1 18:17 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    1402 11月  1 18:37 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   14059 11月  1 18:37 container.log.gz
--rw-r--r-- 1 yusuke-hosokawa yusuke-hosokawa   50946 11月  1 18:37 engine-strata-iq3_s.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    1867 11月  1 18:17 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   69368 11月  1 18:37 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 1176528 11月  1 18:37 quality.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa      41 11月  1 18:17 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa      17 11月  1 18:17 startup.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa      15 11月  1 18:37 strata_env.txt
+drwxrwxr-x 2 user user    4096 11月  1 18:37 .
+drwxrwxr-x 3 user user    4096 11月  1 18:17 ..
+-rw-rw-r-- 1 user user    1402 11月  1 18:37 bench_stdout.txt
+-rw-rw-r-- 1 user user   14059 11月  1 18:37 container.log.gz
+-rw-r--r-- 1 user user   50946 11月  1 18:37 engine-strata-iq3_s.log.gz
+-rw-rw-r-- 1 user user    1867 11月  1 18:17 env_check.txt
+-rw-rw-r-- 1 user user   69368 11月  1 18:37 gpu.csv
+-rw-rw-r-- 1 user user 1176528 11月  1 18:37 quality.jsonl
+-rw-rw-r-- 1 user user      41 11月  1 18:17 repo_commit.txt
+-rw-rw-r-- 1 user user      17 11月  1 18:17 startup.txt
+-rw-rw-r-- 1 user user      15 11月  1 18:37 strata_env.txt
 == 集計
 （品質評価は bench/quality_eval.py score / report で集計する）
 ######## [18:38:10] strata / A
@@ -126,17 +126,17 @@ ready_after_s=16
 == [19:12:46] 停止してログを保存
 保存して停止しました: results/2026-11-01_quality/strata_A
 合計 1376
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa    4096 11月  1 19:12 .
-drwxrwxr-x 4 yusuke-hosokawa yusuke-hosokawa    4096 11月  1 18:38 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    1404 11月  1 19:12 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   17181 11月  1 19:12 container.log.gz
--rw-r--r-- 1 yusuke-hosokawa yusuke-hosokawa   30938 11月  1 19:12 engine-strata-iq3_xxs.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    1867 11月  1 18:38 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  118441 11月  1 19:12 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 1199538 11月  1 19:12 quality.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa      41 11月  1 18:38 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa      17 11月  1 18:38 startup.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa      67 11月  1 19:12 strata_env.txt
+drwxrwxr-x 2 user user    4096 11月  1 19:12 .
+drwxrwxr-x 4 user user    4096 11月  1 18:38 ..
+-rw-rw-r-- 1 user user    1404 11月  1 19:12 bench_stdout.txt
+-rw-rw-r-- 1 user user   17181 11月  1 19:12 container.log.gz
+-rw-r--r-- 1 user user   30938 11月  1 19:12 engine-strata-iq3_xxs.log.gz
+-rw-rw-r-- 1 user user    1867 11月  1 18:38 env_check.txt
+-rw-rw-r-- 1 user user  118441 11月  1 19:12 gpu.csv
+-rw-rw-r-- 1 user user 1199538 11月  1 19:12 quality.jsonl
+-rw-rw-r-- 1 user user      41 11月  1 18:38 repo_commit.txt
+-rw-rw-r-- 1 user user      17 11月  1 18:38 startup.txt
+-rw-rw-r-- 1 user user      67 11月  1 19:12 strata_env.txt
 == 集計
 （品質評価は bench/quality_eval.py score / report で集計する）
 ######## [19:13:18] freetoken / A
@@ -197,16 +197,16 @@ ready_after_s=32
 == [20:05:50] 停止してログを保存
 保存して停止しました: results/2026-11-01_quality/freetoken_A
 合計 1088
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 20:05 .
-drwxrwxr-x 5 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 19:13 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   1416 11月  1 20:05 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   1867 11月  1 19:13 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  66246 11月  1 20:05 freetoken.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    481 11月  1 20:05 freetoken_args.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  51086 11月  1 19:28 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 955302 11月  1 20:05 quality.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     41 11月  1 19:13 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     17 11月  1 19:13 startup.txt
+drwxrwxr-x 2 user user   4096 11月  1 20:05 .
+drwxrwxr-x 5 user user   4096 11月  1 19:13 ..
+-rw-rw-r-- 1 user user   1416 11月  1 20:05 bench_stdout.txt
+-rw-rw-r-- 1 user user   1867 11月  1 19:13 env_check.txt
+-rw-rw-r-- 1 user user  66246 11月  1 20:05 freetoken.log.gz
+-rw-rw-r-- 1 user user    481 11月  1 20:05 freetoken_args.txt
+-rw-rw-r-- 1 user user  51086 11月  1 19:28 gpu.csv
+-rw-rw-r-- 1 user user 955302 11月  1 20:05 quality.jsonl
+-rw-rw-r-- 1 user user     41 11月  1 19:13 repo_commit.txt
+-rw-rw-r-- 1 user user     17 11月  1 19:13 startup.txt
 == 集計
 （品質評価は bench/quality_eval.py score / report で集計する）
 ######## [20:06:25] freetoken / B
@@ -267,16 +267,16 @@ ready_after_s=63
 == [21:55:01] 停止してログを保存
 保存して停止しました: results/2026-11-01_quality/freetoken_B
 合計 1412
-drwxrwxr-x 2 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 21:55 .
-drwxrwxr-x 6 yusuke-hosokawa yusuke-hosokawa   4096 11月  1 20:06 ..
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   1424 11月  1 21:55 bench_stdout.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa   1867 11月  1 20:06 env_check.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa  72983 11月  1 21:55 freetoken.log.gz
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa    444 11月  1 21:55 freetoken_args.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 372299 11月  1 21:55 gpu.csv
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa 959702 11月  1 21:55 quality.jsonl
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     41 11月  1 20:06 repo_commit.txt
--rw-rw-r-- 1 yusuke-hosokawa yusuke-hosokawa     17 11月  1 20:07 startup.txt
+drwxrwxr-x 2 user user   4096 11月  1 21:55 .
+drwxrwxr-x 6 user user   4096 11月  1 20:06 ..
+-rw-rw-r-- 1 user user   1424 11月  1 21:55 bench_stdout.txt
+-rw-rw-r-- 1 user user   1867 11月  1 20:06 env_check.txt
+-rw-rw-r-- 1 user user  72983 11月  1 21:55 freetoken.log.gz
+-rw-rw-r-- 1 user user    444 11月  1 21:55 freetoken_args.txt
+-rw-rw-r-- 1 user user 372299 11月  1 21:55 gpu.csv
+-rw-rw-r-- 1 user user 959702 11月  1 21:55 quality.jsonl
+-rw-rw-r-- 1 user user     41 11月  1 20:06 repo_commit.txt
+-rw-rw-r-- 1 user user     17 11月  1 20:07 startup.txt
 == 集計
 （品質評価は bench/quality_eval.py score / report で集計する）
 ######## 採点（HumanEval はネットワークなしのコンテナで実行）

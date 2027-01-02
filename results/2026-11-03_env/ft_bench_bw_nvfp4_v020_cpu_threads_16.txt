@@ -17,7 +17,7 @@ pcie.link.gen.current, pcie.link.width.current, pcie.link.gen.max, pcie.link.wid
     nvfp4      2.65 MB     42.1 GB/s     27.0 GB/s     1.56x  offload
        overlapped: CPU-MoE 24.9 + PCIe 24.2 GB/s -> hybrid fetches 49.3% of misses
 
-  saved: /root/.cache/freetoken/benchbw/GPU-15248469-c7a9-4de1-9546-150abf035df0.json (1 rows benched, 2 in the profile)
+  saved: /root/.cache/freetoken/benchbw/GPU-[redacted].json (1 rows benched, 2 in the profile)
 
 
 == 保存されたプロファイル ==
@@ -29,7 +29,7 @@ pcie.link.gen.current, pcie.link.width.current, pcie.link.gen.max, pcie.link.wid
   "gpu": {
     "index": 0,
     "name": "NVIDIA GeForce RTX 5090",
-    "uuid": "GPU-15248469-c7a9-4de1-9546-150abf035df0"
+    "uuid": "GPU-[redacted]"
   },
   "cpu": {
     "model": "AMD Ryzen 9 9950X3D2 16-Core Processor",
@@ -134,4 +134,4 @@ pcie.link.gen.current, pcie.link.width.current, pcie.link.gen.max, pcie.link.wid
 }
 
 == 実行中にキャッシュへ書かれたファイル ==
-2026-11-03 06:57  2283  /data/freetoken-bench/cache/127aa0a920ce-cu130-v1/freetoken/benchbw/GPU-15248469-c7a9-4de1-9546-150abf035df0.json
+2026-11-03 06:57  2283  /data/freetoken-bench/cache/127aa0a920ce-cu130-v1/freetoken/benchbw/GPU-[redacted].json

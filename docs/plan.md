@@ -1,4 +1,4 @@
-# 評価計画：FreeToken vs Strata（Qwen3.8-Flash-Next / Seedcore-01）
+# 評価計画：FreeToken vs Strata（Qwen3.8-Flash-Next / bench-host）
 
 下書きと議論は Claude のドキュメントで行い、確定した内容をここに反映する。
 
@@ -73,7 +73,7 @@
 - [ ] Strataでlogprobsが取れるか
 - [ ] StrataのLinuxビルド（CUDA 13）と、RTX 50シリーズ × CUDA 13.2の既知の不具合を避ける組み合わせ
 - [ ] 両エンジンのcache hit率の定義が同じか
-- [ ] Seedcore-01の現在のPCIe幅とRAM速度
+- [ ] bench-hostの現在のPCIe幅とRAM速度
 - [ ] モデルと量子化版のライセンス
 - [ ] エージェント評価では外向き通信を既定で遮断する
 

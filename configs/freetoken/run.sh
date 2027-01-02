@@ -36,7 +36,7 @@ case "$MODE" in
     CACHE="${FT_CACHE:-radix}" ;;
   *) echo "未知のモード: $MODE" >&2; exit 1 ;;
 esac
-# 前回記事（0.1.2）の起動オプションを v0.2.0 の名前で引き継ぐ（seedcore-ops/docs/FREETOKEN-MEMORY.md）。
+# 前回記事（0.1.2）の起動オプションを v0.2.0 の名前で引き継ぐ（[private-ops-repo]/docs/FREETOKEN-MEMORY.md）。
 # ただし prefill のチャンクは、2026-11-01 の感度確認を受けて 2048 から 8192 に変えた
 ARGS=(--model-path "$MODEL" --served-model-name "$SERVED" --host 0.0.0.0 --port 8080
       --moe-strategy "${FT_STRATEGY:-offload}" --moe-cache-auto --memory-ratio 0.88

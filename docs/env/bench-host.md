@@ -1,4 +1,4 @@
-# Seedcore-01 検証環境
+# bench-host 検証環境
 
 計測のたびに `scripts/env_check.sh` の出力を `results/<run>/env_check.txt` に残す。このファイルには、構成と変更履歴だけをまとめる。
 
@@ -22,7 +22,7 @@
 
 | 場所 | 中身 |
 | --- | --- |
-| `/home`（SN8100、nvme0n1p3） | 空き 3.1TB。`~/apps/nvfp4-strata-comparison/`（2026-10-11 の比較実験）、`~/apps/strata-comparison-source/`（Strata のソース）、`~/apps/freetoken-context-fix/`、`~/seedcore-ops/`（FreeToken のメモリ運用メモとガード） |
+| `/home`（SN8100、nvme0n1p3） | 空き 3.1TB。`~/apps/nvfp4-strata-comparison/`（2026-10-11 の比較実験）、`~/apps/strata-comparison-source/`（Strata のソース）、`~/apps/freetoken-context-fix/`、`~/[private-ops-repo]/`（FreeToken のメモリ運用メモとガード） |
 | `/data`（SN7100、nvme1n1p1、ext4） | `freetoken-flash-next/models/Qwen3.8-Flash-Next-NVFP4`（NVFP4 の重み）、`freetoken-flash-next/cache/`、`llama-flash-next/`（llama.cpp、2026-08） |
 | Docker | FreeToken はコンテナ `freetoken-qwen38-flash-next-trial`（127.0.0.1:1919）で動かしている |
 
@@ -43,7 +43,7 @@ sudo apt-mark unhold $(apt-mark showhold | grep nvidia)
 
 ## リポジトリへの push
 
-Seedcore-01 からは、このリポジトリ専用の書き込み可デプロイキー（`~/.ssh/local_llm_bench_deploy`、ホスト別名 `github-llmbench`）で push する。GitHub CLI は使わない。
+bench-host からは、このリポジトリ専用の書き込み可デプロイキー（`~/.ssh/local_llm_bench_deploy`、ホスト別名 `github-llmbench`）で push する。GitHub CLI は使わない。
 
 ## 変更履歴
 
